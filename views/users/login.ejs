@@ -1,0 +1,18 @@
+<%layout("/layouts/boilerplate")%>
+<body>
+    
+    <div class="col-6 offset-3">
+        <h3>Login Wanderlust</h3>
+        <br>
+        <form action="/login" method="post" class="needs-validation" novalidate>
+            <label for="username" class="form-label">Username</label>
+            <input type="text" class="form-control" name="username" placeholder="enter UserName" required>
+            <div class="valid-feedback" >Looks Good</div>
+            <br>
+            <label for="password" class="form-label">Password</label>
+            <input type="password" name="password" class="form-control" placeholder="enter password" required>
+            <br>
+            <button class="btn btn-success">login</button>
+        </form>
+    </div>
+</body>
